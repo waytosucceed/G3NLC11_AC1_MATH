@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activity 1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<style>
+  .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 1000;
+  }
+
+  .arrow-left {
+    left: 10px;
+  }
+
+  .arrow-right {
+    right: 10px;
+  }
+
+  .scene {
+    img {
+
+      position: relative;
+    }
+    /* background-color: rgb(250, 228, 250); */
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  /* Additional styles for content and images */
+  .content {
+    position: relative;
+    max-width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .scene img {
+    max-width: 100%;
+    height: auto;
+  }
+  .navigation{
+    /* background-color: rgb(250, 228, 250); */
+  }
+</style>
+
+<body>
+  <!-- Audio elements for sounds  -->
+
+  <audio id="trail" src="./sounds/trail.mp3"></audio>
+  <audio id="pail" src="./sounds/pail.mp3"></audio>
+  <audio id="rain" src="./sounds/rain.mp3"></audio>
+  <audio id="snail" src="./sounds/snail.mp3"></audio>
+  <audio id="paint" src="./sounds/paint.mp3"></audio>
+  <audio id="air" src="./sounds/air.mp3"></audio>
+   <audio id="chain" src="./sounds/chain.mp3"></audio>
+  <audio id="stay" src="./sounds/stay.mp3"></audio>
+  <audio id="play" src="./sounds/play.mp3"></audio>
+  <audio id="clay" src="./sounds/clay.mp3"></audio>
+  <audio id="display" src="./sounds/display.mp3"></audio>
+  <audio id="delay" src="./sounds/delay.mp3"></audio>
+  <audio id="always" src="./sounds/always.mp3"></audio>
+  <audio id="crayon" src="./sounds/crayon.mp3"></audio>
+  <audio id="sailboat" src="./sounds/sailboat.mp3"></audio>
+  <audio id="way" src="./sounds/way.mp3"></audio>
+
+ 
+  
+
+
+  
+  
+  
+  <div class="header" style="box-shadow:3px 3px 10px rgb(0, 0, 0); z-index: 1;">
+    <img src="Logo.png" alt="Logo" class="logo" />
+    <img src="header.png" alt="Header Image" class="header-img" />
+  </div>
+
+
+  <div class="content">
+    <!-- SCENE 1 -->
+    <div class="scene" id="scene1">
+      <img src="1.png" alt="Scene 1 Image" />
+      <div class="text"></div>
+    </div>
+
+    <!-- SCENE 2 -->
+    <div class="scene hidden" id="scene2">
+      <img src="2.png" alt="Scene 2 Image" />
+      <div class="text">
+
+      </div>
+    </div>
+
+    <!-- SCENE 3 -->
+    <div class="scene hidden" id="scene3">
+      <img src="3.png" alt="Scene 3 Image" />
+   
+    </div>
+
+    <!-- SCENE 4 -->
+    <div class="scene hidden" id="scene4">
+      <img src="4.png" alt="Scene 4 Image" />
+      <div class="text">
+        <li><button onclick="playSound('trail')">🔊 Trail</button></li>
+        <li><button onclick="playSound('pail')">🔊 Pail</button></li>
+      </div>
+      
+    </div>
+
+    <!-- SCENE 5 -->
+    <div class="scene hidden" id="scene5">
+      <img src="5.png" alt="Scene 5 Image" />
+      <div class="text">
+        <li><button onclick="playSound('rain')">🔊 Rain</button></li>
+        <li><button onclick="playSound('paint')">🔊 Paint</button></li>
+        <li><button onclick="playSound('snail')">🔊 Snail</button></li>
+        <li><button onclick="playSound('air')">🔊 Air</button></li>
+        <li><button onclick="playSound('chain')">🔊 Chain</button></li>
+      </div>
+    </div>
+ 
+
+  <!-- SCENE 6 -->
+  <div class="scene hidden" id="scene6">
+    <img src="6.png" alt="Scene 6 Image" />
+    <div class="text">
+     
+      </div>
+    </div>
+   
+  </div>
+
+  <!-- SCENE 7 -->
+  <div class="scene hidden" id="scene7">
+    <img src="7.png" alt="Scene 7 Image" />
+    <div class="text">
+       <li><button onclick="playSound('stay')">🔊 Stay</button></li>
+      
+    </div>
+  </div>
+
+  <!-- SCENE 8 -->
+  <div class="scene hidden" id="scene8">
+    <img src="8.png" alt="Scene 8 Image" />
+    <div class="text">
+      <li><button onclick="playSound('play')">🔊 Play</button></li>
+      <li><button onclick="playSound('clay')">🔊 Clay</button></li>
+      <li><button onclick="playSound('display')">🔊 Display</button></li>
+      <li><button onclick="playSound('delay')">🔊 Delay</button></li>
+    </div>
+  </div>
+
+  <!-- SCENE 9 -->
+  <div class="scene hidden" id="scene9">
+    <img src="9.png" alt="Scene 9 Image" />
+    <div class="text">
+      
+      <li><button onclick="playSound('always')">🔊 Always</button></li>
+      <li><button onclick="playSound('crayon')">🔊 Crayon</button></li>
+    </div>
+  </div>
+
+  <!-- SCENE 10 -->
+  <div class="scene hidden" id="scene10">
+    <img src="10.png" alt="Scene 10 Image" />
+    
+  </div>
+
+  <!-- SCENE 11 -->
+  <div class="scene hidden" id="scene11">
+    <img src="11.png" alt="Scene 11 Image" />
+    <div class="text">
+       <li><button onclick="playSound('sailboat')">🔊 Sailbot</button></li>
+        <li><button onclick="playSound('way')">🔊 Way</button></li>
+    </div>
+  </div>
+
+  <!-- SCENE 12 -->
+  <div class="scene hidden" id="scene12">
+    <img src="12.png" alt="Scene 12 Image" />
+    <div class="text">
+      <div class="text">
+       
+      </div>
+    </div>
+  </div>
+
+  <!-- SCENE 13 -->
+  <div class="scene hidden" id="scene13">
+    <img src="13.png" alt="Scene 13 Image" />
+    <div class="text">
+
+    </div>
+  </div>
+  
+
+ 
+
+ 
+
+ 
+
+
+
+
+<p></p>
+
+  <div class="arrow arrow-left" onclick="prevScene()">&#9664;</div>
+  <div class="arrow arrow-right" onclick="nextScene()">&#9654;</div>
+
+
+  <div class="navigation">
+    <button id="prevBtn" onclick="prevScene()">Back</button>
+    <button id="nextBtn" onclick="nextScene()">Next</button>
+  </div>
+  </div>
+
+  <script>
+       function speak(text) {
+
+const speech = new SpeechSynthesisUtterance(text);
+speech.pitch = 1;
+speech.rate = 1;
+speech.volume = 1;
+
+// Get available voices and select an American one if available
+const voices = window.speechSynthesis.getVoices();
+const americanVoice = voices.find(voice => voice.name.includes('US') || voice.name.includes('American'));
+if (americanVoice) {
+    speech.voice = americanVoice;
+}
+
+window.speechSynthesis.speak(speech);
+}
+
+
+    function playSound(soundId) {
+      var audio = document.getElementById(soundId);
+      if (audio) {
+        audio.play();
+      }
+    }
+   
+   
+    let currentScene = 1;
+ 
+    function showScene(sceneNumber) {
+      document.querySelectorAll(".scene").forEach((scene, index) => {
+        scene.classList.toggle("hidden", index !== sceneNumber - 1);
+      });
+    }
+
+    function nextScene() {
+      if (currentScene < 13) {
+        currentScene++;
+        showScene(currentScene);
+      }
+    }
+
+    function prevScene() {
+      if (currentScene > 1) {
+        currentScene--;
+        showScene(currentScene);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      showScene(currentScene);
+    });
+  </script>
+</body>
+
+</html>
